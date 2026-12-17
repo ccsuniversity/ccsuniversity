@@ -186,6 +186,7 @@ The university maintains separate lists for government and aided colleges, profe
 | **University Portal** | [https://www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in) |
 | **Result Portal** | [https://ccsuniversityweb.com](https://ccsuniversityweb.com) |
 | **Online RTI** | [https://ccsuniversity.github.io/rti/](https://ccsuniversity.github.io/rti/) (file RTI applications and first appeals) |
+| **Online RTI (ind.in)** | [https://ccsuniversity.github.io/rti-ind/](https://ccsuniversity.github.io/rti-ind/) (ind.in version, for www.ccsuniversity.ind.in) |
 | **Document Verification** | [Portal page](https://ccsuniversity.github.io/rti/verify.html) · official: [https://verification.ccsuniversity.ac](https://verification.ccsuniversity.ac) |
 | **SCRIET – Sir Chhotu Ram Institute of Engineering & Technology, Meerut, a Constituent College of Chaudhary Charan Singh University, Meerut (formerly Meerut University, Meerut)** | [https://ccsuscriet.com](https://ccsuscriet.com) |
 | ✉️ **Registrar** | [registrar@ccsuniversity.ac](mailto:registrar@ccsuniversity.ac) |
