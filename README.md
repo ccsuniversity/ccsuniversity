@@ -12,13 +12,20 @@ A public state university in Meerut, Uttar Pradesh, India, serving higher educat
 
 <br/>
 
-<a href="https://www.ccsuniversity.ac"><img src="https://img.shields.io/badge/Official%20Website-www.ccsuniversity.ac-14297A?style=for-the-badge&logo=googlechrome&logoColor=F4C751" alt="Official website of CCS University Meerut: www.ccsuniversity.ac"/></a>
+<a href="https://www.ccsuniversity.ac"><img src="https://img.shields.io/badge/Official%20Website-www.ccsuniversity.ac-14297A?style=for-the-badge&logo=googlechrome&logoColor=F4C751" alt="Official Website: www.ccsuniversity.ac"/></a>
 &nbsp;
-<a href="https://www.ccsuniversity.ind.in"><img src="https://img.shields.io/badge/University%20Portal-www.ccsuniversity.ind.in-7A1F2B?style=for-the-badge&logo=googlechrome&logoColor=F4C751" alt="University portal of CCS University Meerut: www.ccsuniversity.ind.in"/></a>
+<a href="https://www.ccsuniversity.ind.in"><img src="https://img.shields.io/badge/University%20Portal-www.ccsuniversity.ind.in-7A1F2B?style=for-the-badge&logo=googlechrome&logoColor=F4C751" alt="University Portal: www.ccsuniversity.ind.in"/></a>
+&nbsp;
+<a href="https://www.ccsuniversity-ac.in"><img src="https://img.shields.io/badge/Website-www.ccsuniversity--ac.in-14297A?style=for-the-badge&logo=googlechrome&logoColor=F4C751" alt="Website: www.ccsuniversity-ac.in"/></a>
+<br/>
+<a href="https://ccsuniversityweb.com"><img src="https://img.shields.io/badge/Website-ccsuniversityweb.com-14297A?style=for-the-badge&logo=googlechrome&logoColor=F4C751" alt="Website: ccsuniversityweb.com"/></a>
+&nbsp;
+<a href="https://ccsuscriet.com"><img src="https://img.shields.io/badge/SCRIET-ccsuscriet.com-7A1F2B?style=for-the-badge&logo=googlechrome&logoColor=F4C751" alt="SCRIET: ccsuscriet.com"/></a>
 
 <br/><br/>
 
-🌐 **Website:** [https://www.ccsuniversity.ac](https://www.ccsuniversity.ac) &nbsp;|&nbsp; 🏛️ **Portal:** [https://www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in)
+🌐 **Official Website:** [www.ccsuniversity.ac](https://www.ccsuniversity.ac) &nbsp;|&nbsp; 🏛️ **University Portal:** [www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in) &nbsp;|&nbsp; 🌐 **Website:** [www.ccsuniversity-ac.in](https://www.ccsuniversity-ac.in)<br/>
+🌐 **Website:** [ccsuniversityweb.com](https://ccsuniversityweb.com) &nbsp;|&nbsp; 🏫 **SCRIET:** [ccsuscriet.com](https://ccsuscriet.com)
 
 <img src="https://img.shields.io/badge/Established-1965-14297A?style=flat-square" alt="Established 1965"/> <img src="https://img.shields.io/badge/Type-State%20University-14297A?style=flat-square" alt="State University"/> <img src="https://img.shields.io/badge/NAAC-A%2B%2B-F4C751?style=flat-square&labelColor=7A1F2B" alt="NAAC A++"/> <img src="https://img.shields.io/badge/Campus-222%20acres-14297A?style=flat-square" alt="222 acre campus"/> <img src="https://img.shields.io/badge/Location-Meerut%2C%20Uttar%20Pradesh-14297A?style=flat-square" alt="Meerut, Uttar Pradesh"/>
 
@@ -37,6 +44,7 @@ A public state university in Meerut, Uttar Pradesh, India, serving higher educat
 - [Notable Facts](#-notable-facts)
 - [Vision and Mission](#-vision-and-mission)
 - [Quick Links](#-quick-links)
+- [Contact](#-contact)
 
 ---
 
@@ -153,16 +161,44 @@ The university maintains separate lists for government and aided colleges, profe
 
 <div align="center">
 
-<a href="https://www.ccsuniversity.ac"><img src="https://img.shields.io/badge/🌐%20Visit-www.ccsuniversity.ac-14297A?style=for-the-badge" alt="www.ccsuniversity.ac"/></a>
+<a href="https://www.ccsuniversity.ac"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Visit-www.ccsuniversity.ac-14297A?style=for-the-badge" alt="www.ccsuniversity.ac"/></a>
 &nbsp;
-<a href="https://www.ccsuniversity.ind.in"><img src="https://img.shields.io/badge/🏛️%20Visit-www.ccsuniversity.ind.in-7A1F2B?style=for-the-badge" alt="www.ccsuniversity.ind.in"/></a>
+<a href="https://www.ccsuniversity.ind.in"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Visit-www.ccsuniversity.ind.in-7A1F2B?style=for-the-badge" alt="www.ccsuniversity.ind.in"/></a>
+&nbsp;
+<a href="https://www.ccsuniversity-ac.in"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Visit-www.ccsuniversity--ac.in-14297A?style=for-the-badge" alt="www.ccsuniversity-ac.in"/></a>
+<br/><br/>
+<a href="https://ccsuniversityweb.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Visit-ccsuniversityweb.com-14297A?style=for-the-badge" alt="ccsuniversityweb.com"/></a>
+&nbsp;
+<a href="https://ccsuscriet.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Visit-ccsuscriet.com-7A1F2B?style=for-the-badge" alt="ccsuscriet.com"/></a>
 
 </div>
 
-- **Official website:** [https://www.ccsuniversity.ac](https://www.ccsuniversity.ac)
-- **University portal:** [https://www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in)
+| | Link |
+| --- | --- |
+| **Official Website** | [https://www.ccsuniversity.ac](https://www.ccsuniversity.ac) |
+| **University Portal** | [https://www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in) |
+| **Website** | [https://www.ccsuniversity-ac.in](https://www.ccsuniversity-ac.in) |
+| **Website** | [https://ccsuniversityweb.com](https://ccsuniversityweb.com) |
+| **SCRIET** | [https://ccsuscriet.com](https://ccsuscriet.com) |
+| ✉️ **Registrar** | [registrar@ccsuniversity.ac](mailto:registrar@ccsuniversity.ac) |
+| ✉️ **Vigilance** | [vigilance@ccsuniversity.ac](mailto:vigilance@ccsuniversity.ac) |
+| ✉️ **Vigilance** | [ccsu.vigilance@ccsuniversity.ac](mailto:ccsu.vigilance@ccsuniversity.ac) |
 
-Admissions, results, syllabi, examination schedules, affiliation information, notices and contact details are available on these two websites.
+Admissions, results, syllabi, examination schedules, affiliation information, notices and contact details are available on the university websites.
+
+---
+
+## 📬 Contact
+
+| Office | Email |
+| --- | --- |
+| **Registrar** | [registrar@ccsuniversity.ac](mailto:registrar@ccsuniversity.ac) |
+| **Vigilance** | [vigilance@ccsuniversity.ac](mailto:vigilance@ccsuniversity.ac) |
+| **Vigilance** | [ccsu.vigilance@ccsuniversity.ac](mailto:ccsu.vigilance@ccsuniversity.ac) |
+| **Postal address** | Chaudhary Charan Singh University, Ramgarhi, Meerut, Uttar Pradesh 250004, India |
+
+**Websites:** [www.ccsuniversity.ac](https://www.ccsuniversity.ac) · [www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in) · [www.ccsuniversity-ac.in](https://www.ccsuniversity-ac.in)<br/>
+[ccsuniversityweb.com](https://ccsuniversityweb.com) · [ccsuscriet.com](https://ccsuscriet.com)
 
 ---
 
@@ -172,6 +208,9 @@ Admissions, results, syllabi, examination schedules, affiliation information, no
 
 *यत्र सत्यस्य परमं निधानम्*
 
-[www.ccsuniversity.ac](https://www.ccsuniversity.ac) · [www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in)
+[www.ccsuniversity.ac](https://www.ccsuniversity.ac) · [www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in) · [www.ccsuniversity-ac.in](https://www.ccsuniversity-ac.in)<br/>
+[ccsuniversityweb.com](https://ccsuniversityweb.com) · [ccsuscriet.com](https://ccsuscriet.com)
+
+✉️ [registrar@ccsuniversity.ac](mailto:registrar@ccsuniversity.ac) · [vigilance@ccsuniversity.ac](mailto:vigilance@ccsuniversity.ac) · [ccsu.vigilance@ccsuniversity.ac](mailto:ccsu.vigilance@ccsuniversity.ac)
 
 </div>
