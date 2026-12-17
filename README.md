@@ -24,8 +24,8 @@ A public state university in Meerut, Uttar Pradesh, India, serving higher educat
 
 <br/><br/>
 
-🌐 **Official Website:** [www.ccsuniversity.ac](https://www.ccsuniversity.ac) <sub>[www.ccsuniversity-ac.in](https://www.ccsuniversity-ac.in) (redirects to the official website)</sub> &nbsp;|&nbsp; 🏛️ **University Portal:** [www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in)<br/>
-📊 **Result Portal:** [ccsuniversityweb.com](https://ccsuniversityweb.com) &nbsp;|&nbsp; 🏫 **SCRIET:** [ccsuscriet.com](https://ccsuscriet.com)
+🌐 **Official Website:** [www.ccsuniversity.ac](https://www.ccsuniversity.ac) <sub>[www.ccsuniversity-ac.in](https://www.ccsuniversity-ac.in) (redirects to the official website)</sub><br/>
+🏛️ **University Portal:** [www.ccsuniversity.ind.in](https://www.ccsuniversity.ind.in) &nbsp;|&nbsp; 📊 **Result Portal:** [ccsuniversityweb.com](https://ccsuniversityweb.com) &nbsp;|&nbsp; 🏫 **SCRIET:** [ccsuscriet.com](https://ccsuscriet.com)
 
 <img src="https://img.shields.io/badge/Established-1965-14297A?style=flat-square" alt="Established 1965"/> <img src="https://img.shields.io/badge/Type-State%20University-14297A?style=flat-square" alt="State University"/> <img src="https://img.shields.io/badge/NAAC-A%2B%2B-F4C751?style=flat-square&labelColor=7A1F2B" alt="NAAC A++"/> <img src="https://img.shields.io/badge/Campus-222%20acres-14297A?style=flat-square" alt="222 acre campus"/> <img src="https://img.shields.io/badge/Location-Meerut%2C%20Uttar%20Pradesh-14297A?style=flat-square" alt="Meerut, Uttar Pradesh"/>
 
